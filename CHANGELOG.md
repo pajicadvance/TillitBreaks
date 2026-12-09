@@ -1,2 +1,2 @@
-- Added Fabric 26.3 version.
-- Added NeoForge 26.2 version.
+- Added Fabric 26.4 version.
+- Added NeoForge 26.3 version.
